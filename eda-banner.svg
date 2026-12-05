@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 290" width="1280" height="290">
+<defs><linearGradient id="bg"><stop stop-color="#e2d5f3"/><stop offset=".5" stop-color="#f4e5ee"/><stop offset="1" stop-color="#f9e9d5"/></linearGradient><path id="star" d="M0 -10 Q0 0 10 0 Q0 0 0 10 Q0 0 -10 0 Q0 0 0 -10Z"/></defs>
+<rect width="1280" height="290" rx="20" fill="url(#bg)"/>
+<g fill="#b89acb"><use href="#star" transform="translate(90 80) scale(2)"/><use href="#star" transform="translate(200 190) scale(1.4)"/><use href="#star" transform="translate(330 56)"/><use href="#star" transform="translate(960 200) scale(1.2)"/><use href="#star" transform="translate(1100 76) scale(2.4)"/><use href="#star" transform="translate(1210 200)"/></g>
+<text x="640" y="170" text-anchor="middle" font-size="74" font-family="Georgia, Times New Roman, serif" fill="#69517e">Hi, I'm Eda.</text>
+</svg>

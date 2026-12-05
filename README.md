@@ -58,13 +58,13 @@
 
 <br>
 
-## ✍️ Writing
+## Writing
 
 [Read my articles on Medium ↗](https://medium.com/@edakas)
 
 <br>
 
-## 💌 Connect
+## Connect
 
 **Email:** [eda.kas60@gmail.com](mailto:eda.kas60@gmail.com)
 

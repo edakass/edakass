@@ -26,7 +26,7 @@
     </td>
     <td>
       <h3>Hopeful Side</h3>
-      <p>Discover the brighter side of the world through positive news, daily discoveries, and meaningful moments.</p>
+      <p>A mobile app that helps you see the brighter side of the world through positive news, daily discoveries, and personalized constellations.</p>
       <a href="https://hopefulside.com">Website ↗</a>
       <br><br>
       <a href="https://apps.apple.com/my/app/hopeful-side/id6816175260">

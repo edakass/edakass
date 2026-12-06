@@ -50,7 +50,6 @@
   </tr>
 </table>
 
-<br>
 
 ## Writing
 
@@ -62,7 +61,7 @@
 **Email:** [eda.kas60@gmail.com](mailto:eda.kas60@gmail.com)
 
 
-
+<br>
 ### 🐍 Contribution Snake
 
 <picture>

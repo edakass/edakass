@@ -1,21 +1,15 @@
-
 <p align="center">
   <img src="./eda-banner.svg" width="100%" alt="Hi, I'm Eda." />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/eda-ka%C5%9F-289943180/">
-    <img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="LinkedIn" />
-  </a>
+  <a href="https://www.linkedin.com/in/eda-ka%C5%9F-289943180/"><img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="LinkedIn" /></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://medium.com/@edakas">
-    <img width="30" src="https://cdn.simpleicons.org/medium/888888" alt="Medium" />
-  </a>
+  <a href="https://medium.com/@edakas"><img width="30" src="https://cdn.simpleicons.org/medium/333333" alt="Medium" /></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="mailto:eda.kas60@gmail.com">
-    <img width="30" src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" alt="Gmail" />
-  </a>
+  <a href="mailto:eda.kas60@gmail.com"><img width="30" src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" alt="Gmail" /></a>
 </p>
+
 
 ## Projects
 
@@ -62,14 +56,11 @@
 
 [Read my articles on Medium ↗](https://medium.com/@edakas)
 
-<br>
 
 ## Connect
 
 **Email:** [eda.kas60@gmail.com](mailto:eda.kas60@gmail.com)
 
-
-<br>
 
 
 ### 🐍 Contribution Snake

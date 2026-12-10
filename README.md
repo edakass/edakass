@@ -21,13 +21,11 @@
     <td>
       <h3>Hopeful Side</h3>
       <p>A mobile app that helps you see the brighter side of the world through positive news, daily discoveries, and personalized constellations.</p>
-      <a href="https://hopefulside.com">Website ↗</a>
-      <br><br>
-      <a href="https://apps.apple.com/my/app/hopeful-side/id6816175260">
-        <img height="36" src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" />
-      </a>
-      &nbsp;
-      <a href="https://play.google.com/store/apps/details?id=com.hopeful.app">Google Play ↗</a>
+      <p><a href="https://hopefulside.com/"><strong>🌐 Website</strong> ↗</a></p>
+      <p>
+        <a href="https://apps.apple.com/my/app/hopeful-side/id6816175260"><img align="middle" height="36" src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" /></a>
+        <a href="https://play.google.com/store/apps/details?id=com.hopeful.app"><img align="middle" height="54" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" /></a>
+      </p>
     </td>
   </tr>
   <tr>
